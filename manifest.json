@@ -1,0 +1,27 @@
+{
+  "id": "sejuchang",
+  "name": "色剧场",
+  "version": "1.0.2",
+  "description": "色剧场站源 · 分类 · 搜索 · 多线路播放 · 去广告 · 全部分页",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "sejuchang2.cc", "www.sejuchang2.cc",
+    "sejuchang3.cc", "www.sejuchang3.cc",
+    "sejuchang4.cc", "www.sejuchang4.cc",
+    "sejuchang5.cc", "www.sejuchang5.cc",
+    "sejuchang6.cc", "www.sejuchang6.cc",
+    "sejuchang7.cc", "www.sejuchang7.cc",
+    "sejuchang8.cc", "www.sejuchang8.cc",
+    "sejuchang9.cc", "www.sejuchang9.cc",
+    "sejuchang10.cc", "www.sejuchang10.cc",
+    "*.xbv2608.com",
+    "pp2.xbp261111.top"
+  ],
+  "capabilities": ["search"],
+  "aliases": ["色剧场", "sejuchang", "51吃瓜网"],
+  "baseUrl": "https://www.sejuchang8.cc",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true
+}
